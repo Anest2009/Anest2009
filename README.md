@@ -80,12 +80,9 @@ I am particularly interested in AI-native applications, developer infrastructure
 
 ## GitHub Activity
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anest2009&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&hide_title=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anest2009&layout=compact&theme=transparent&hide_border=true&hide_title=true" />
-</p>
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Anest2009&theme=github-compact&hide_border=true&bg_color=transparent&custom_title=Contribution%20Activity)](https://github.com/Anest2009)
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=Anest2009&theme=transparent&hide_border=true" />
+[![GitHub Streak](https://streak-stats.demolab.com?user=Anest2009&theme=transparent&hide_border=true)](https://github.com/Anest2009)
 
 ---
 

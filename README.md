@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 I’m currently a high school student passionate about web development and software engineering<br>🧠 I’m currently learning backend development with Node.js, Express, and MongoDB<br>🚀 I’m currently working on various web projects to sharpen my skills and build my portfolio<br>🤝 I’m looking to collaborate on creative tech projects and hackathons<br>💼 I’m looking for internship opportunities to gain real-world experience<br>💬 Ask me about front-end development, UI/UX design, or building websites from idea to deployment<br>⚡ Fun fact: I built my first full website before I could even drive a car—and now I help others bring their ideas to life through clean code and slick UI.
+🧠 I’m currently learning backend development with Node.js, Express, and MongoDB<br>🚀 I’m currently working on various web projects to sharpen my skills and build my portfolio<br>🤝 I’m looking to collaborate on creative tech projects and hackathons<br>💼 I’m looking for internship opportunities to gain real-world experience<br>💬 Ask me about front-end development, UI/UX design, or building websites from idea to deployment<br>⚡ Fun fact: I built my first full website before I could even drive a car—and now I help others bring their ideas to life through clean code and slick UI.
 
 
 ## 🌐 Socials:
